@@ -7,7 +7,7 @@ DASHBOARD_DEBUG = os.environ.get("DASHBOARD_DEBUG", "false").lower() == "true"
 # ── Paths ─────────────────────────────────────────────
 BASE_DIR        = os.path.dirname(os.path.abspath(__file__))
 DATA_RAW        = os.path.join(BASE_DIR, "data", "raw")
-DATA_PROCESSED  = os.path.join(BASE_DIR, "data", "processed")
+#DATA_PROCESSED  = os.path.join(BASE_DIR, "data", "processed")
 DATA_FINAL      = os.path.join(BASE_DIR, "data", "final")
 
 # ── RSS Feed Sources ───────────────────────────────────
@@ -155,8 +155,8 @@ KNOWN_BRANDS = {
 }
 
 # ── Dashboard ─────────────────────────────────────────
-DASHBOARD_PORT  = 8050
-DASHBOARD_DEBUG = True
+#DASHBOARD_PORT  = 8050
+#DASHBOARD_DEBUG = True
 
 # ── Scheduler ─────────────────────────────────────────────────────
 PIPELINE_INTERVAL_HOURS = 6

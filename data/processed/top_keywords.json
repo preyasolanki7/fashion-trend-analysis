@@ -1,0 +1,402 @@
+[
+  {
+    "keyword": "jean",
+    "frequency": 206
+  },
+  {
+    "keyword": "madewell",
+    "frequency": 183
+  },
+  {
+    "keyword": "dress",
+    "frequency": 170
+  },
+  {
+    "keyword": "white",
+    "frequency": 163
+  },
+  {
+    "keyword": "black",
+    "frequency": 146
+  },
+  {
+    "keyword": "bag",
+    "frequency": 142
+  },
+  {
+    "keyword": "denim",
+    "frequency": 137
+  },
+  {
+    "keyword": "love",
+    "frequency": 123
+  },
+  {
+    "keyword": "story",
+    "frequency": 121
+  },
+  {
+    "keyword": "consumer",
+    "frequency": 116
+  },
+  {
+    "keyword": "skirt",
+    "frequency": 110
+  },
+  {
+    "keyword": "blue",
+    "frequency": 109
+  },
+  {
+    "keyword": "shirt",
+    "frequency": 107
+  },
+  {
+    "keyword": "carolyn",
+    "frequency": 105
+  },
+  {
+    "keyword": "last",
+    "frequency": 102
+  },
+  {
+    "keyword": "green",
+    "frequency": 100
+  },
+  {
+    "keyword": "zara",
+    "frequency": 99
+  },
+  {
+    "keyword": "event",
+    "frequency": 97
+  },
+  {
+    "keyword": "soft",
+    "frequency": 95
+  },
+  {
+    "keyword": "note",
+    "frequency": 94
+  },
+  {
+    "keyword": "march",
+    "frequency": 93
+  },
+  {
+    "keyword": "jacket",
+    "frequency": 93
+  },
+  {
+    "keyword": "york",
+    "frequency": 92
+  },
+  {
+    "keyword": "formula",
+    "frequency": 91
+  },
+  {
+    "keyword": "shade",
+    "frequency": 88
+  },
+  {
+    "keyword": "many",
+    "frequency": 87
+  },
+  {
+    "keyword": "night",
+    "frequency": 87
+  },
+  {
+    "keyword": "moment",
+    "frequency": 84
+  },
+  {
+    "keyword": "shoe",
+    "frequency": 83
+  },
+  {
+    "keyword": "john",
+    "frequency": 83
+  },
+  {
+    "keyword": "nail",
+    "frequency": 82
+  },
+  {
+    "keyword": "cool",
+    "frequency": 82
+  },
+  {
+    "keyword": "ingredient",
+    "frequency": 81
+  },
+  {
+    "keyword": "friend",
+    "frequency": 76
+  },
+  {
+    "keyword": "silhouette",
+    "frequency": 76
+  },
+  {
+    "keyword": "star",
+    "frequency": 76
+  },
+  {
+    "keyword": "fresh",
+    "frequency": 76
+  },
+  {
+    "keyword": "natural",
+    "frequency": 75
+  },
+  {
+    "keyword": "coat",
+    "frequency": 72
+  },
+  {
+    "keyword": "family",
+    "frequency": 71
+  },
+  {
+    "keyword": "pant",
+    "frequency": 70
+  },
+  {
+    "keyword": "runway",
+    "frequency": 70
+  },
+  {
+    "keyword": "episode",
+    "frequency": 70
+  },
+  {
+    "keyword": "wedding",
+    "frequency": 69
+  },
+  {
+    "keyword": "accessory",
+    "frequency": 65
+  },
+  {
+    "keyword": "heel",
+    "frequency": 65
+  },
+  {
+    "keyword": "routine",
+    "frequency": 65
+  },
+  {
+    "keyword": "free",
+    "frequency": 64
+  },
+  {
+    "keyword": "work",
+    "frequency": 64
+  },
+  {
+    "keyword": "performance",
+    "frequency": 62
+  },
+  {
+    "keyword": "point",
+    "frequency": 62
+  },
+  {
+    "keyword": "content",
+    "frequency": 61
+  },
+  {
+    "keyword": "different",
+    "frequency": 61
+  },
+  {
+    "keyword": "floral",
+    "frequency": 61
+  },
+  {
+    "keyword": "late",
+    "frequency": 60
+  },
+  {
+    "keyword": "city",
+    "frequency": 60
+  },
+  {
+    "keyword": "rise",
+    "frequency": 60
+  },
+  {
+    "keyword": "clean",
+    "frequency": 59
+  },
+  {
+    "keyword": "finish",
+    "frequency": 59
+  },
+  {
+    "keyword": "pink",
+    "frequency": 58
+  },
+  {
+    "keyword": "ballet",
+    "frequency": 58
+  },
+  {
+    "keyword": "experience",
+    "frequency": 58
+  },
+  {
+    "keyword": "jasmine",
+    "frequency": 58
+  },
+  {
+    "keyword": "child",
+    "frequency": 57
+  },
+  {
+    "keyword": "tiara",
+    "frequency": 57
+  },
+  {
+    "keyword": "line",
+    "frequency": 56
+  },
+  {
+    "keyword": "porter",
+    "frequency": 56
+  },
+  {
+    "keyword": "crew",
+    "frequency": 56
+  },
+  {
+    "keyword": "party",
+    "frequency": 55
+  },
+  {
+    "keyword": "book",
+    "frequency": 55
+  },
+  {
+    "keyword": "interest",
+    "frequency": 55
+  },
+  {
+    "keyword": "ready",
+    "frequency": 54
+  },
+  {
+    "keyword": "celebrity",
+    "frequency": 53
+  },
+  {
+    "keyword": "styling",
+    "frequency": 53
+  },
+  {
+    "keyword": "warm",
+    "frequency": 53
+  },
+  {
+    "keyword": "sandal",
+    "frequency": 52
+  },
+  {
+    "keyword": "blazer",
+    "frequency": 52
+  },
+  {
+    "keyword": "print",
+    "frequency": 52
+  },
+  {
+    "keyword": "west",
+    "frequency": 51
+  },
+  {
+    "keyword": "deal",
+    "frequency": 51
+  },
+  {
+    "keyword": "sneaker",
+    "frequency": 51
+  },
+  {
+    "keyword": "sephora",
+    "frequency": 51
+  },
+  {
+    "keyword": "room",
+    "frequency": 50
+  },
+  {
+    "keyword": "face",
+    "frequency": 50
+  },
+  {
+    "keyword": "hand",
+    "frequency": 50
+  },
+  {
+    "keyword": "much",
+    "frequency": 50
+  },
+  {
+    "keyword": "fabric",
+    "frequency": 50
+  },
+  {
+    "keyword": "personal",
+    "frequency": 50
+  },
+  {
+    "keyword": "shape",
+    "frequency": 50
+  },
+  {
+    "keyword": "elle",
+    "frequency": 50
+  },
+  {
+    "keyword": "meghan",
+    "frequency": 49
+  },
+  {
+    "keyword": "button",
+    "frequency": 49
+  },
+  {
+    "keyword": "luxury",
+    "frequency": 49
+  },
+  {
+    "keyword": "paul",
+    "frequency": 49
+  },
+  {
+    "keyword": "nordstrom",
+    "frequency": 49
+  },
+  {
+    "keyword": "bazaar",
+    "frequency": 49
+  },
+  {
+    "keyword": "bridgerton",
+    "frequency": 49
+  },
+  {
+    "keyword": "princess",
+    "frequency": 48
+  },
+  {
+    "keyword": "artist",
+    "frequency": 48
+  },
+  {
+    "keyword": "butter",
+    "frequency": 48
+  }
+]

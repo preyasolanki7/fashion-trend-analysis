@@ -1,0 +1,174 @@
+{
+  "insights": [
+    {
+      "type": "emerging",
+      "title": "Dopamine Dressing is the fastest-growing trend",
+      "body": "Growing at +1138.2% — up from 0.0% to 5.69% media share.",
+      "metric": "+1138.2%",
+      "priority": "HIGH"
+    },
+    {
+      "type": "emerging",
+      "title": "Trend Cluster 3 gaining momentum",
+      "body": "+487.8% growth this period. Currently 1.9% of fashion media.",
+      "metric": "+487.8%",
+      "priority": "HIGH"
+    },
+    {
+      "type": "dominant",
+      "title": "Quiet Luxury dominates fashion media",
+      "body": "Holds 17.5% of all editorial coverage — the single largest trend cluster.",
+      "metric": "17.5%",
+      "priority": "MEDIUM"
+    },
+    {
+      "type": "declining",
+      "title": "Utility Streetwear is losing momentum",
+      "body": "Down -30.6% — editorial share dropping from 2.56% to 1.63%.",
+      "metric": "-30.6%",
+      "priority": "MEDIUM"
+    },
+    {
+      "type": "declining",
+      "title": "Sustainable Fashion is losing momentum",
+      "body": "Down -50.0% — editorial share dropping from 10.26% to 4.88%.",
+      "metric": "-50.0%",
+      "priority": "MEDIUM"
+    },
+    {
+      "type": "material",
+      "title": "Denim surging in editorial",
+      "body": "'denim' is a top keyword in the Denim Revival cluster (+183.3%).",
+      "metric": "denim",
+      "priority": "LOW"
+    },
+    {
+      "type": "brand",
+      "title": "COS leads editorial coverage",
+      "body": "34 mentions — primarily in the Minimalist Chic space. Positioning: Premium / Elevated.",
+      "metric": "34 mentions",
+      "priority": "LOW"
+    },
+    {
+      "type": "opportunity",
+      "title": "Arket underexposed to Trend Cluster 3",
+      "body": "Currently focused on Quiet Luxury. Trend Cluster 3 is an emerging opportunity (+487.8%).",
+      "metric": "Gap",
+      "priority": "MEDIUM"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "HIGH",
+      "action": "Invest in Dopamine Dressing collection expansion",
+      "rationale": "+1138.2% editorial growth signals rising consumer demand.",
+      "horizon": "Next 1–2 seasons",
+      "trend": "Dopamine Dressing"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Invest in Trend Cluster 3 collection expansion",
+      "rationale": "+487.8% editorial growth signals rising consumer demand.",
+      "horizon": "Next 1–2 seasons",
+      "trend": "Trend Cluster 3"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Invest in Denim Revival collection expansion",
+      "rationale": "+183.3% editorial growth signals rising consumer demand.",
+      "horizon": "Next 1–2 seasons",
+      "trend": "Denim Revival"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Invest in Power Dressing collection expansion",
+      "rationale": "+111.1% editorial growth signals rising consumer demand.",
+      "horizon": "Next 1–2 seasons",
+      "trend": "Power Dressing"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Invest in Quiet Luxury collection expansion",
+      "rationale": "+86.0% editorial growth signals rising consumer demand.",
+      "horizon": "Next 1–2 seasons",
+      "trend": "Quiet Luxury"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Invest in Summer Romanticism collection expansion",
+      "rationale": "+49.0% editorial growth signals rising consumer demand.",
+      "horizon": "Next 1–2 seasons",
+      "trend": "Summer Romanticism"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Deepen editorial presence in Quiet Luxury",
+      "rationale": "Dominates 17.5% of media — highest brand visibility opportunity.",
+      "horizon": "Current season",
+      "trend": "Quiet Luxury"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Phase down Utility Streetwear SKU volume",
+      "rationale": "-30.6% drop in editorial share indicates softening demand.",
+      "horizon": "Immediate",
+      "trend": "Utility Streetwear"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Phase down Sustainable Fashion SKU volume",
+      "rationale": "-50.0% drop in editorial share indicates softening demand.",
+      "horizon": "Immediate",
+      "trend": "Sustainable Fashion"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Phase down Leather & Edge SKU volume",
+      "rationale": "-59.6% drop in editorial share indicates softening demand.",
+      "horizon": "Immediate",
+      "trend": "Leather & Edge"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Phase down Boho Revival SKU volume",
+      "rationale": "-62.2% drop in editorial share indicates softening demand.",
+      "horizon": "Immediate",
+      "trend": "Boho Revival"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Phase down Trend Cluster 0 SKU volume",
+      "rationale": "-80.6% drop in editorial share indicates softening demand.",
+      "horizon": "Immediate",
+      "trend": "Trend Cluster 0"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Pilot Trend Cluster 3 capsule for Arket",
+      "rationale": "Arket currently absent from this growing trend cluster.",
+      "horizon": "Next season",
+      "trend": "Trend Cluster 3"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Pilot Trend Cluster 3 capsule for Nordstrom",
+      "rationale": "Nordstrom currently absent from this growing trend cluster.",
+      "horizon": "Next season",
+      "trend": "Trend Cluster 3"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Pilot Denim Revival capsule for Chanel",
+      "rationale": "Chanel currently absent from this growing trend cluster.",
+      "horizon": "Next season",
+      "trend": "Denim Revival"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Pilot Trend Cluster 3 capsule for Zara",
+      "rationale": "Zara currently absent from this growing trend cluster.",
+      "horizon": "Next season",
+      "trend": "Trend Cluster 3"
+    }
+  ]
+}

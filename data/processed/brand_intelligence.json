@@ -1,0 +1,758 @@
+[
+  {
+    "brand": "COS",
+    "total_mentions": 34,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 20.6,
+      "Quiet Luxury": 17.6,
+      "Coastal Cool": 11.8,
+      "Power Dressing": 11.8,
+      "Dopamine Dressing": 8.8,
+      "Leather & Edge": 8.8,
+      "Sustainable Fashion": 5.9,
+      "Denim Revival": 5.9,
+      "Trend Cluster 3": 2.9,
+      "Summer Romanticism": 2.9,
+      "Boho Revival": 2.9
+    },
+    "period_a": 5,
+    "period_b": 30,
+    "momentum": "Growing",
+    "sample_articles": [
+      "7 Bachelorette Outfits for Every Activity on the Itinerary",
+      "Dress Code: Lela Rose Has Perfected the Art of Day-to-Dinner",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "Ryunosukeokazaki Tokyo Fall 2026",
+      "Inside YSL Beauty’s Gen Z Playbook"
+    ]
+  },
+  {
+    "brand": "Arket",
+    "total_mentions": 23,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 26.1,
+      "Power Dressing": 13.0,
+      "Sustainable Fashion": 8.7,
+      "Dopamine Dressing": 8.7,
+      "Minimalist Chic": 8.7,
+      "Denim Revival": 8.7,
+      "Trend Cluster 0": 4.3,
+      "Utility Streetwear": 4.3,
+      "Coastal Cool": 4.3,
+      "Leather & Edge": 4.3,
+      "Summer Romanticism": 4.3,
+      "Boho Revival": 4.3
+    },
+    "period_a": 1,
+    "period_b": 22,
+    "momentum": "Growing",
+    "sample_articles": [
+      "‘Lunch Dances’ Turns the New York Public Library Into a Stag",
+      "7 Natural-Finish Moisturizers That Deliver Hydration Without",
+      "A Homecoming! Loewe Marked Its Bergdorf Goodman Arrival with",
+      "The Scoop with 66°North’s Helgi Óskarsson: A Third Store in ",
+      "Inside YSL Beauty’s Gen Z Playbook"
+    ]
+  },
+  {
+    "brand": "Nordstrom",
+    "total_mentions": 19,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 31.6,
+      "Denim Revival": 26.3,
+      "Quiet Luxury": 21.1,
+      "Summer Romanticism": 5.3,
+      "Power Dressing": 5.3,
+      "Leather & Edge": 5.3,
+      "Coastal Cool": 5.3
+    },
+    "period_a": 4,
+    "period_b": 15,
+    "momentum": "Growing",
+    "sample_articles": [
+      "7 Bachelorette Outfits for Every Activity on the Itinerary",
+      "How to Style the Cardigan—Spring's Hero Item",
+      "7 Natural-Finish Moisturizers That Deliver Hydration Without",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "Just Browsing: Silky Separates, Colorful Knitwear, and Elega"
+    ]
+  },
+  {
+    "brand": "Chanel",
+    "total_mentions": 16,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 31.2,
+      "Power Dressing": 25.0,
+      "Dopamine Dressing": 12.5,
+      "Minimalist Chic": 12.5,
+      "Coastal Cool": 6.2,
+      "Trend Cluster 3": 6.2,
+      "Boho Revival": 6.2
+    },
+    "period_a": 1,
+    "period_b": 15,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Meghan Markle Pairs a New Dress With a Favorite Princess Dia",
+      "The Vogue Business Beauty Trend Tracker",
+      "Sky Blue Is the Only Eyeshadow Color You Need in 2026",
+      "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "Everything to Know About Loli Bahia, Rosalía’s Rumored New G"
+    ]
+  },
+  {
+    "brand": "Zara",
+    "total_mentions": 13,
+    "dominant_trend": "Denim Revival",
+    "positioning": "Accessible Contemporary",
+    "trend_spread": {
+      "Denim Revival": 38.5,
+      "Quiet Luxury": 23.1,
+      "Leather & Edge": 15.4,
+      "Boho Revival": 7.7,
+      "Power Dressing": 7.7,
+      "Minimalist Chic": 7.7
+    },
+    "period_a": 3,
+    "period_b": 11,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Meghan Markle Pairs a New Dress With a Favorite Princess Dia",
+      "The Best Zara New Arrivals to Shop for Spring 2026 | Vogue",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "Sky Blue Is the Only Eyeshadow Color You Need in 2026",
+      "Hidden Gems Under $50 to Shop From Amazon’s Big Spring Sale"
+    ]
+  },
+  {
+    "brand": "Prada",
+    "total_mentions": 12,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 41.7,
+      "Quiet Luxury": 16.7,
+      "Coastal Cool": 16.7,
+      "Power Dressing": 8.3,
+      "Denim Revival": 8.3,
+      "Dopamine Dressing": 8.3
+    },
+    "period_a": 0,
+    "period_b": 12,
+    "momentum": "Growing",
+    "sample_articles": [
+      "What Four Stylish Muslims Wore This Eid",
+      "How to Style the Cardigan—Spring's Hero Item",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "Everything to Know About Loli Bahia, Rosalía’s Rumored New G",
+      "The Best Spring Trends of 2026"
+    ]
+  },
+  {
+    "brand": "Gucci",
+    "total_mentions": 11,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 36.4,
+      "Power Dressing": 18.2,
+      "Coastal Cool": 9.1,
+      "Trend Cluster 3": 9.1,
+      "Summer Romanticism": 9.1,
+      "Denim Revival": 9.1,
+      "Dopamine Dressing": 9.1
+    },
+    "period_a": 1,
+    "period_b": 10,
+    "momentum": "Growing",
+    "sample_articles": [
+      "How to Style the Cardigan—Spring's Hero Item",
+      "Everything to Know About Loli Bahia, Rosalía’s Rumored New G",
+      "ITS Contest Names All 10 Finalists Winners for 2026",
+      "The 2026 Way to Style Boots and Jeans Is Easier Than You Thi",
+      "This Sophisticated Note Is in All of the Most Intoxicating P"
+    ]
+  },
+  {
+    "brand": "Saint Laurent",
+    "total_mentions": 11,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 27.3,
+      "Boho Revival": 18.2,
+      "Power Dressing": 18.2,
+      "Coastal Cool": 9.1,
+      "Leather & Edge": 9.1,
+      "Quiet Luxury": 9.1,
+      "Dopamine Dressing": 9.1
+    },
+    "period_a": 2,
+    "period_b": 9,
+    "momentum": "Growing",
+    "sample_articles": [
+      "How to Style the Cardigan—Spring's Hero Item",
+      "Everything to Know About Loli Bahia, Rosalía’s Rumored New G",
+      "Everything to Know About Olivia Rodrigo’s Upcoming Third Alb",
+      "10 Fashion Secrets We Learned From <i>Marc by Sofia</i>",
+      "Everything to Know About Olivia Rodrigo’s Third Album"
+    ]
+  },
+  {
+    "brand": "The Row",
+    "total_mentions": 9,
+    "dominant_trend": "Power Dressing",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Power Dressing": 44.4,
+      "Quiet Luxury": 22.2,
+      "Trend Cluster 0": 11.1,
+      "Leather & Edge": 11.1,
+      "Minimalist Chic": 11.1
+    },
+    "period_a": 2,
+    "period_b": 7,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Harry Styles and Zoë Kravitz Take Their Travel Accessories V",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "Zoë Kravitz and Harry Styles's Travel-Day Looks Leave a Lot ",
+      "The Best Spring Trends of 2026",
+      "15 Blazers That Are Forever Classics"
+    ]
+  },
+  {
+    "brand": "Dior",
+    "total_mentions": 8,
+    "dominant_trend": "Power Dressing",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Power Dressing": 37.5,
+      "Minimalist Chic": 25.0,
+      "Boho Revival": 12.5,
+      "Dopamine Dressing": 12.5,
+      "Quiet Luxury": 12.5
+    },
+    "period_a": 0,
+    "period_b": 8,
+    "momentum": "Growing",
+    "sample_articles": [
+      "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "Revisiting Diana Ross’ Most Iconic Footwear Eras",
+      "‘Love Story’ Star Paul Anthony Kelly Was An E-Commerce Model",
+      "The Major Handbag Trends of Fall 2026 Have Arrived: 7 It Sty",
+      "Spotted in New York: Off-Duty Supermodels Wearing These Fren"
+    ]
+  },
+  {
+    "brand": "Mango",
+    "total_mentions": 7,
+    "dominant_trend": "Denim Revival",
+    "positioning": "Accessible Contemporary",
+    "trend_spread": {
+      "Denim Revival": 71.4,
+      "Quiet Luxury": 14.3,
+      "Minimalist Chic": 14.3
+    },
+    "period_a": 0,
+    "period_b": 7,
+    "momentum": "Growing",
+    "sample_articles": [
+      "7 Bachelorette Outfits for Every Activity on the Itinerary",
+      "The Best Weekend Sales Across Fashion, Beauty & Lifestyle",
+      "Jeans! Tops! Flats! Here's Everything a Shopping Editor Is E",
+      "I Just Found the Chicest Spring Pieces Hiding in Nordstrom's",
+      "Nordstrom's Spring Sale Ends in 4 Days: These Are the Trendy"
+    ]
+  },
+  {
+    "brand": "Net-a-Porter",
+    "total_mentions": 7,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 28.6,
+      "Denim Revival": 28.6,
+      "Minimalist Chic": 14.3,
+      "Summer Romanticism": 14.3,
+      "Power Dressing": 14.3
+    },
+    "period_a": 0,
+    "period_b": 7,
+    "momentum": "Growing",
+    "sample_articles": [
+      "7 Bachelorette Outfits for Every Activity on the Itinerary",
+      "How to Style the Cardigan—Spring's Hero Item",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "Just Browsing: Silky Separates, Colorful Knitwear, and Elega",
+      "The Best Weekend Sales Across Fashion, Beauty & Lifestyle"
+    ]
+  },
+  {
+    "brand": "Ralph Lauren",
+    "total_mentions": 7,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 42.9,
+      "Minimalist Chic": 28.6,
+      "Sustainable Fashion": 14.3,
+      "Dopamine Dressing": 14.3
+    },
+    "period_a": 0,
+    "period_b": 7,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Meghan Markle Pairs a New Dress With a Favorite Princess Dia",
+      "How to Style the Cardigan—Spring's Hero Item",
+      "Duchess Meghan Takes Her Minimalist Montecito Style to the R",
+      "Meghan Markle Pairs Her Minimalist Gown With a Special Acces",
+      "What’s Fact and What’s Fiction in FX’s <em>Love Story</em>"
+    ]
+  },
+  {
+    "brand": "Versace",
+    "total_mentions": 7,
+    "dominant_trend": "Power Dressing",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Power Dressing": 28.6,
+      "Denim Revival": 14.3,
+      "Coastal Cool": 14.3,
+      "Leather & Edge": 14.3,
+      "Minimalist Chic": 14.3,
+      "Sustainable Fashion": 14.3
+    },
+    "period_a": 1,
+    "period_b": 6,
+    "momentum": "Growing",
+    "sample_articles": [
+      "<em>Love Story</em> Episode 8 Recap: Claustrophobia at JFK J",
+      "Everything to Know About Loli Bahia, Rosalía’s Rumored New G",
+      "Dua Lipa Wears Three Designer Looks in One Night to Celebrat",
+      "The Best Spring Trends of 2026",
+      "We're Stepping Into Little White Dress Season—Dua Lipa Said "
+    ]
+  },
+  {
+    "brand": "Valentino",
+    "total_mentions": 6,
+    "dominant_trend": "Dopamine Dressing",
+    "positioning": "Youth / Street",
+    "trend_spread": {
+      "Dopamine Dressing": 33.3,
+      "Quiet Luxury": 16.7,
+      "Minimalist Chic": 16.7,
+      "Summer Romanticism": 16.7,
+      "Boho Revival": 16.7
+    },
+    "period_a": 0,
+    "period_b": 6,
+    "momentum": "Growing",
+    "sample_articles": [
+      "7 Bachelorette Outfits for Every Activity on the Itinerary",
+      "The Vogue Business Beauty Trend Tracker",
+      "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "This Sophisticated Note Is in All of the Most Intoxicating P",
+      "I Thought This Shoe Trend Was Dated, But These Elegant Sprin"
+    ]
+  },
+  {
+    "brand": "Celine",
+    "total_mentions": 5,
+    "dominant_trend": "Leather & Edge",
+    "positioning": "Accessible Contemporary",
+    "trend_spread": {
+      "Leather & Edge": 60.0,
+      "Dopamine Dressing": 20.0,
+      "Quiet Luxury": 20.0
+    },
+    "period_a": 3,
+    "period_b": 2,
+    "momentum": "Declining",
+    "sample_articles": [
+      "The Vogue Business Beauty Trend Tracker",
+      "<i>Bazaar</i> Editors React to the New Phoebe Philo Collecti",
+      "The Fresh Celebrity-Approved Outfit Formulas We’re Copying T",
+      "Kim Gordon Is Still the Coolest Girl in the Room",
+      "If You're Buying a New Pair of Shoes, Choose a Pair in One o"
+    ]
+  },
+  {
+    "brand": "Levi's",
+    "total_mentions": 5,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 60.0,
+      "Denim Revival": 40.0
+    },
+    "period_a": 0,
+    "period_b": 5,
+    "momentum": "Growing",
+    "sample_articles": [
+      "How to Style the Cardigan—Spring's Hero Item",
+      "The Best Weekend Sales Across Fashion, Beauty & Lifestyle",
+      "Jeans! Tops! Flats! Here's Everything a Shopping Editor Is E",
+      "I Just Found the Chicest Spring Pieces Hiding in Nordstrom's",
+      "'90s Minimalism Is My 2026 Aesthetic—7 Staples I'm Relying O"
+    ]
+  },
+  {
+    "brand": "Calvin Klein",
+    "total_mentions": 4,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 50.0,
+      "Quiet Luxury": 25.0,
+      "Sustainable Fashion": 25.0
+    },
+    "period_a": 0,
+    "period_b": 4,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Beauty Marks: The Best Beauty Looks of the Week",
+      "What <i>Bazaar</i> Editors Are Actually Buying From Amazon’s",
+      "What’s Fact and What’s Fiction in FX’s <em>Love Story</em>",
+      "'90s Minimalism Is My 2026 Aesthetic—7 Staples I'm Relying O"
+    ]
+  },
+  {
+    "brand": "Givenchy",
+    "total_mentions": 4,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 25.0,
+      "Coastal Cool": 25.0,
+      "Sustainable Fashion": 25.0,
+      "Dopamine Dressing": 25.0
+    },
+    "period_a": 1,
+    "period_b": 3,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Over The Moon, LaPietra, and Lein Kicked Off New York Bridal",
+      "Everything to Know About Loli Bahia, Rosalía’s Rumored New G",
+      "All the Times Princess Kate Has Worn a Tiara Through the Yea",
+      "From Oxblood Lips to IDGAF Eye Makeup: Fashion Month Was a B"
+    ]
+  },
+  {
+    "brand": "H&M",
+    "total_mentions": 4,
+    "dominant_trend": "Power Dressing",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Power Dressing": 50.0,
+      "Quiet Luxury": 25.0,
+      "Denim Revival": 25.0
+    },
+    "period_a": 1,
+    "period_b": 3,
+    "momentum": "Growing",
+    "sample_articles": [
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "My Friend Gave Me a Strict Budget to Update Her Spring Wardr",
+      "The Best Dressed People I Know in NYC and London Will Be Int",
+      "Hate Short Shorts? Zendaya Knows the Exact Length Fashion Pe"
+    ]
+  },
+  {
+    "brand": "Adidas",
+    "total_mentions": 3,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 33.3,
+      "Denim Revival": 33.3,
+      "Power Dressing": 33.3
+    },
+    "period_a": 0,
+    "period_b": 3,
+    "momentum": "Growing",
+    "sample_articles": [
+      "The Launch: Fashion News to Know This March",
+      "Jeans! Tops! Flats! Here's Everything a Shopping Editor Is E",
+      "Wait: Did Hailey Bieber Just Declare These Heels Spring’s Bi"
+    ]
+  },
+  {
+    "brand": "Fendi",
+    "total_mentions": 3,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 33.3,
+      "Leather & Edge": 33.3,
+      "Dopamine Dressing": 33.3
+    },
+    "period_a": 1,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "When Bridgerton Divorces Class From Race, It Ruins The Fanta",
+      "From Oxblood Lips to IDGAF Eye Makeup: Fashion Month Was a B"
+    ]
+  },
+  {
+    "brand": "Loewe",
+    "total_mentions": 3,
+    "dominant_trend": "Sustainable Fashion",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Sustainable Fashion": 33.3,
+      "Minimalist Chic": 33.3,
+      "Power Dressing": 33.3
+    },
+    "period_a": 0,
+    "period_b": 3,
+    "momentum": "Growing",
+    "sample_articles": [
+      "A Homecoming! Loewe Marked Its Bergdorf Goodman Arrival with",
+      "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "The Best Spring Trends of 2026"
+    ]
+  },
+  {
+    "brand": "Nike",
+    "total_mentions": 3,
+    "dominant_trend": "Leather & Edge",
+    "positioning": "Accessible Contemporary",
+    "trend_spread": {
+      "Leather & Edge": 66.7,
+      "Minimalist Chic": 33.3
+    },
+    "period_a": 2,
+    "period_b": 1,
+    "momentum": "Declining",
+    "sample_articles": [
+      "The Fresh Celebrity-Approved Outfit Formulas We’re Copying T",
+      "Kim Gordon Is Still the Coolest Girl in the Room",
+      "'90s Minimalism Is My 2026 Aesthetic—7 Staples I'm Relying O"
+    ]
+  },
+  {
+    "brand": "Balenciaga",
+    "total_mentions": 2,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 50.0,
+      "Dopamine Dressing": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Meghan Markle Pairs a New Dress With a Favorite Princess Dia",
+      "A Comprehensive Guide to Every BTS Member’s Beauty Routine"
+    ]
+  },
+  {
+    "brand": "Bottega Veneta",
+    "total_mentions": 2,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 50.0,
+      "Power Dressing": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "The Major Handbag Trends of Fall 2026 Have Arrived: 7 It Sty"
+    ]
+  },
+  {
+    "brand": "Burberry",
+    "total_mentions": 2,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 50.0,
+      "Quiet Luxury": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "How to Style the Cardigan—Spring's Hero Item",
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr"
+    ]
+  },
+  {
+    "brand": "Massimo Dutti",
+    "total_mentions": 2,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 50.0,
+      "Minimalist Chic": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "5 Blouse Trends French Women Will Wear With Jeans, Skirts, a"
+    ]
+  },
+  {
+    "brand": "Matches",
+    "total_mentions": 2,
+    "dominant_trend": "Denim Revival",
+    "positioning": "Accessible Contemporary",
+    "trend_spread": {
+      "Denim Revival": 50.0,
+      "Quiet Luxury": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Pro Tip: Don't Skip J.Crew Men's—5 Looks Our NYC Fashion Edi",
+      "These Are the 5 Most-Reviewed Foundations at Sephora—Here's "
+    ]
+  },
+  {
+    "brand": "Off-White",
+    "total_mentions": 2,
+    "dominant_trend": "Power Dressing",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Power Dressing": 50.0,
+      "Sustainable Fashion": 50.0
+    },
+    "period_a": 2,
+    "period_b": 0,
+    "momentum": "Declining",
+    "sample_articles": [
+      "15 Blazers That Are Forever Classics",
+      "The Pussycat Dolls Are Back! The Now-Trio Stepped Out in NYC"
+    ]
+  },
+  {
+    "brand": "Reformation",
+    "total_mentions": 2,
+    "dominant_trend": "Dopamine Dressing",
+    "positioning": "Youth / Street",
+    "trend_spread": {
+      "Dopamine Dressing": 50.0,
+      "Power Dressing": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "The Vogue Business Beauty Trend Tracker",
+      "Spotted in New York: Off-Duty Supermodels Wearing These Fren"
+    ]
+  },
+  {
+    "brand": "Toteme",
+    "total_mentions": 2,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 50.0,
+      "Power Dressing": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "The Car Coat is Fashion’s Favorite Transitional Coat for Spr",
+      "My Friend Gave Me a Strict Budget to Update Her Spring Wardr"
+    ]
+  },
+  {
+    "brand": "Uniqlo",
+    "total_mentions": 2,
+    "dominant_trend": "Dopamine Dressing",
+    "positioning": "Youth / Street",
+    "trend_spread": {
+      "Dopamine Dressing": 50.0,
+      "Denim Revival": 50.0
+    },
+    "period_a": 0,
+    "period_b": 2,
+    "momentum": "Growing",
+    "sample_articles": [
+      "Kotohayokozawa Tokyo Fall 2026",
+      "The Best Weekend Sales Across Fashion, Beauty & Lifestyle"
+    ]
+  },
+  {
+    "brand": "Alexander McQueen",
+    "total_mentions": 1,
+    "dominant_trend": "Sustainable Fashion",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Sustainable Fashion": 100.0
+    },
+    "period_a": 1,
+    "period_b": 0,
+    "momentum": "Declining",
+    "sample_articles": [
+      "All the Times Princess Kate Has Worn a Tiara Through the Yea"
+    ]
+  },
+  {
+    "brand": "Everlane",
+    "total_mentions": 1,
+    "dominant_trend": "Denim Revival",
+    "positioning": "Accessible Contemporary",
+    "trend_spread": {
+      "Denim Revival": 100.0
+    },
+    "period_a": 0,
+    "period_b": 1,
+    "momentum": "Growing",
+    "sample_articles": [
+      "The Best Weekend Sales Across Fashion, Beauty & Lifestyle"
+    ]
+  },
+  {
+    "brand": "Jacquemus",
+    "total_mentions": 1,
+    "dominant_trend": "Minimalist Chic",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Minimalist Chic": 100.0
+    },
+    "period_a": 0,
+    "period_b": 1,
+    "momentum": "Growing",
+    "sample_articles": [
+      "I Don't Live in Capri, but I Dress Like I Do—The Runways Pre"
+    ]
+  },
+  {
+    "brand": "Stella McCartney",
+    "total_mentions": 1,
+    "dominant_trend": "Quiet Luxury",
+    "positioning": "Premium / Elevated",
+    "trend_spread": {
+      "Quiet Luxury": 100.0
+    },
+    "period_a": 0,
+    "period_b": 1,
+    "momentum": "Growing",
+    "sample_articles": [
+      "If You're Buying a New Pair of Shoes, Choose a Pair in One o"
+    ]
+  }
+]

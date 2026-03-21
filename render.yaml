@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fashion-dashboard
+    runtime: python
+    buildCommand: pip install --prefer-binary -r requirements.txt
+    startCommand: gunicorn dashboard.app:server
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9

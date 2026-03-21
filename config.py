@@ -1,5 +1,8 @@
 # config.py  —  central settings for the entire project
 import os
+DATA_PROCESSED = os.environ.get("DATA_PROCESSED", "data/processed")
+DASHBOARD_PORT = int(os.environ.get("PORT", 8050))
+DASHBOARD_DEBUG = os.environ.get("DASHBOARD_DEBUG", "false").lower() == "true"
 
 # ── Paths ─────────────────────────────────────────────
 BASE_DIR        = os.path.dirname(os.path.abspath(__file__))

@@ -1,0 +1,762 @@
+{
+  "precision": 0.323943661971831,
+  "recall": 0.3108108108108108,
+  "f1": 0.31724137931034485,
+  "tp": 23,
+  "fp": 48,
+  "fn": 51,
+  "false_positives": {
+    "cos": 6,
+    "gucci": 3,
+    "dior": 3,
+    "ralph lauren": 2,
+    "prada": 3,
+    "givenchy": 3,
+    "fendi": 1,
+    "the row": 1,
+    "off-white": 1,
+    "arket": 4,
+    "chanel": 4,
+    "valentino": 3,
+    "zara": 3,
+    "celine": 1,
+    "reformation": 1,
+    "saint laurent": 1,
+    "nordstrom": 3,
+    "mango": 1,
+    "balenciaga": 1,
+    "massimo dutti": 1,
+    "versace": 1,
+    "loewe": 1
+  },
+  "matching_misses": {},
+  "oov_misses": {
+    "elie saab": 1,
+    "carven": 1,
+    "tory burch": 2,
+    "topshop": 1,
+    "open edit": 1,
+    "good american": 1,
+    "vince": 1,
+    "veronica beard": 1,
+    "ag": 1,
+    "phoebe philo": 1,
+    "j.crew": 2,
+    "chloe": 1,
+    "lee jeans": 1,
+    "vivienne westwood": 1,
+    "stanley": 1,
+    "amazon": 1,
+    "neutrogena": 1,
+    "eltamd": 1,
+    "native": 1,
+    "arabiyat prestige": 1,
+    "ycz": 1,
+    "narcotica": 1,
+    "gulf orchid": 1,
+    "assaf": 1,
+    "veronica de piante": 1,
+    "loeffler randall": 1,
+    "shopbop": 1,
+    "favorite daughter": 1,
+    "revolve": 1,
+    "tony bianco": 1,
+    "khaite": 1,
+    "jenny packham": 1,
+    "cartier": 2,
+    "a.emery": 1,
+    "lgr": 1,
+    "the frankie shop": 1,
+    "lido": 1,
+    "stuart weitzman": 1,
+    "fara homidi beauty": 1,
+    "pat mcgrath": 1,
+    "anna sui": 1,
+    "marc jacobs": 1,
+    "miu miu": 1,
+    "orebella": 1,
+    "louis vuitton": 1,
+    "ferragamo": 1,
+    "kallmeyer": 1,
+    "veronique gabai": 1
+  },
+  "per_article": [
+    {
+      "id": "0339cdaad0c7",
+      "title": "From Oxblood Lips to IDGAF Eye Makeup: Fashion Month Was a B",
+      "gold": [
+        "carven",
+        "elie saab",
+        "saint laurent"
+      ],
+      "predicted": [
+        "cos",
+        "dior",
+        "fendi",
+        "givenchy",
+        "gucci",
+        "prada",
+        "ralph lauren",
+        "saint laurent"
+      ],
+      "tp": [
+        "saint laurent"
+      ],
+      "fp": [
+        "cos",
+        "dior",
+        "fendi",
+        "givenchy",
+        "gucci",
+        "prada",
+        "ralph lauren"
+      ],
+      "fn": [
+        "carven",
+        "elie saab"
+      ],
+      "precision": 0.125,
+      "recall": 0.3333333333333333
+    },
+    {
+      "id": "03a864019ec3",
+      "title": "Jake Shane Completely Missed The Point Of If I Had Legs I’d ",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "08c332c4e83d",
+      "title": "In Paris, Every French Woman’s Transitional Wardrobe Starts ",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "091a23c7f419",
+      "title": "The 15 Best Airbnbs in Palm Springs for Mid-Century Modern D",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "25251e99e300",
+      "title": "Taylor Swift Is Officially Making Her 2026 Awards Season Deb",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "2f752d3f8898",
+      "title": "15 Blazers That Are Forever Classics",
+      "gold": [],
+      "predicted": [
+        "arket",
+        "cos",
+        "off-white",
+        "the row"
+      ],
+      "tp": [],
+      "fp": [
+        "arket",
+        "cos",
+        "off-white",
+        "the row"
+      ],
+      "fn": [],
+      "precision": 0.0,
+      "recall": null
+    },
+    {
+      "id": "2fd7abf0044a",
+      "title": "Every It Girl's Transitional Wardrobe Includes This Elegant ",
+      "gold": [],
+      "predicted": [
+        "arket",
+        "chanel",
+        "cos",
+        "dior",
+        "valentino"
+      ],
+      "tp": [],
+      "fp": [
+        "arket",
+        "chanel",
+        "cos",
+        "dior",
+        "valentino"
+      ],
+      "fn": [],
+      "precision": 0.0,
+      "recall": null
+    },
+    {
+      "id": "3ce2c862be1f",
+      "title": "Nordstrom's Spring Sale Ends in 4 Days: These Are the Trendy",
+      "gold": [
+        "mango",
+        "nordstrom",
+        "open edit",
+        "topshop",
+        "tory burch"
+      ],
+      "predicted": [
+        "mango",
+        "nordstrom"
+      ],
+      "tp": [
+        "mango",
+        "nordstrom"
+      ],
+      "fp": [],
+      "fn": [
+        "open edit",
+        "topshop",
+        "tory burch"
+      ],
+      "precision": 1.0,
+      "recall": 0.4
+    },
+    {
+      "id": "482ddde5bb65",
+      "title": "Princess Kate Is So Regal in a Rare, Official New Tiara Port",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "640d71840642",
+      "title": "Jeans! Tops! Flats! Here's Everything a Shopping Editor Is E",
+      "gold": [
+        "adidas",
+        "ag",
+        "good american",
+        "levi's",
+        "mango",
+        "nordstrom",
+        "veronica beard",
+        "vince"
+      ],
+      "predicted": [
+        "adidas",
+        "levi's",
+        "mango",
+        "nordstrom"
+      ],
+      "tp": [
+        "adidas",
+        "levi's",
+        "mango",
+        "nordstrom"
+      ],
+      "fp": [],
+      "fn": [
+        "ag",
+        "good american",
+        "veronica beard",
+        "vince"
+      ],
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    {
+      "id": "68bf400fc84d",
+      "title": "Phoebe Philo Collection E",
+      "gold": [
+        "phoebe philo"
+      ],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [
+        "phoebe philo"
+      ],
+      "precision": null,
+      "recall": 0.0
+    },
+    {
+      "id": "7008ca3f2fed",
+      "title": "The Best Spring/Summer 2026 Fashion Campaigns",
+      "gold": [
+        "chloe",
+        "j.crew",
+        "lee jeans",
+        "nordstrom",
+        "prada",
+        "vivienne westwood"
+      ],
+      "predicted": [
+        "nordstrom",
+        "prada"
+      ],
+      "tp": [
+        "nordstrom",
+        "prada"
+      ],
+      "fp": [],
+      "fn": [
+        "chloe",
+        "j.crew",
+        "lee jeans",
+        "vivienne westwood"
+      ],
+      "precision": 1.0,
+      "recall": 0.3333333333333333
+    },
+    {
+      "id": "73e9369e628e",
+      "title": "Hidden Gems Under $50 to Shop From Amazon’s Big Spring Sale",
+      "gold": [
+        "amazon",
+        "eltamd",
+        "native",
+        "neutrogena",
+        "stanley"
+      ],
+      "predicted": [
+        "zara"
+      ],
+      "tp": [],
+      "fp": [
+        "zara"
+      ],
+      "fn": [
+        "amazon",
+        "eltamd",
+        "native",
+        "neutrogena",
+        "stanley"
+      ],
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "id": "766bc3708f72",
+      "title": "The Bachelorette Cast Taylor Frankie Paul For The Mess. They",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "904f20a31d4f",
+      "title": "The Vogue Business Beauty Trend Tracker",
+      "gold": [
+        "arabiyat prestige",
+        "assaf",
+        "gulf orchid",
+        "narcotica",
+        "ycz"
+      ],
+      "predicted": [
+        "arket",
+        "celine",
+        "chanel",
+        "cos",
+        "reformation",
+        "valentino"
+      ],
+      "tp": [],
+      "fp": [
+        "arket",
+        "celine",
+        "chanel",
+        "cos",
+        "reformation",
+        "valentino"
+      ],
+      "fn": [
+        "arabiyat prestige",
+        "assaf",
+        "gulf orchid",
+        "narcotica",
+        "ycz"
+      ],
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "id": "997cc24a0245",
+      "title": "How to Style the Cardigan—Spring's Hero Item",
+      "gold": [
+        "burberry",
+        "favorite daughter",
+        "khaite",
+        "levi's",
+        "loeffler randall",
+        "net-a-porter",
+        "revolve",
+        "shopbop",
+        "tony bianco",
+        "tory burch",
+        "veronica de piante"
+      ],
+      "predicted": [
+        "burberry",
+        "gucci",
+        "levi's",
+        "net-a-porter",
+        "nordstrom",
+        "prada",
+        "ralph lauren",
+        "saint laurent"
+      ],
+      "tp": [
+        "burberry",
+        "levi's",
+        "net-a-porter"
+      ],
+      "fp": [
+        "gucci",
+        "nordstrom",
+        "prada",
+        "ralph lauren",
+        "saint laurent"
+      ],
+      "fn": [
+        "favorite daughter",
+        "khaite",
+        "loeffler randall",
+        "revolve",
+        "shopbop",
+        "tony bianco",
+        "tory burch",
+        "veronica de piante"
+      ],
+      "precision": 0.375,
+      "recall": 0.2727272727272727
+    },
+    {
+      "id": "99b6a8b296f6",
+      "title": "All the Times Princess Kate Has Worn a Tiara Through the Yea",
+      "gold": [
+        "alexander mcqueen",
+        "cartier",
+        "jenny packham"
+      ],
+      "predicted": [
+        "alexander mcqueen",
+        "givenchy"
+      ],
+      "tp": [
+        "alexander mcqueen"
+      ],
+      "fp": [
+        "givenchy"
+      ],
+      "fn": [
+        "cartier",
+        "jenny packham"
+      ],
+      "precision": 0.5,
+      "recall": 0.3333333333333333
+    },
+    {
+      "id": "9af79cab3f3f",
+      "title": "7 Bachelorette Outfits for Every Activity on the Itinerary",
+      "gold": [
+        "a.emery",
+        "lgr",
+        "lido",
+        "net-a-porter",
+        "the frankie shop"
+      ],
+      "predicted": [
+        "cos",
+        "mango",
+        "net-a-porter",
+        "nordstrom",
+        "valentino"
+      ],
+      "tp": [
+        "net-a-porter"
+      ],
+      "fp": [
+        "cos",
+        "mango",
+        "nordstrom",
+        "valentino"
+      ],
+      "fn": [
+        "a.emery",
+        "lgr",
+        "lido",
+        "the frankie shop"
+      ],
+      "precision": 0.2,
+      "recall": 0.2
+    },
+    {
+      "id": "a36eaf02f6c7",
+      "title": "I Thought This Shoe Trend Was Dated, But These Elegant Sprin",
+      "gold": [
+        "valentino"
+      ],
+      "predicted": [
+        "valentino"
+      ],
+      "tp": [
+        "valentino"
+      ],
+      "fp": [],
+      "fn": [],
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "id": "ae34fd868e13",
+      "title": "Meghan Markle Pairs a New Dress With a Favorite Princess Dia",
+      "gold": [
+        "cartier",
+        "chanel",
+        "ralph lauren",
+        "stuart weitzman"
+      ],
+      "predicted": [
+        "balenciaga",
+        "chanel",
+        "ralph lauren",
+        "zara"
+      ],
+      "tp": [
+        "chanel",
+        "ralph lauren"
+      ],
+      "fp": [
+        "balenciaga",
+        "zara"
+      ],
+      "fn": [
+        "cartier",
+        "stuart weitzman"
+      ],
+      "precision": 0.5,
+      "recall": 0.5
+    },
+    {
+      "id": "b363376fe160",
+      "title": "5 Blouse Trends French Women Will Wear With Jeans, Skirts, a",
+      "gold": [],
+      "predicted": [
+        "massimo dutti"
+      ],
+      "tp": [],
+      "fp": [
+        "massimo dutti"
+      ],
+      "fn": [],
+      "precision": 0.0,
+      "recall": null
+    },
+    {
+      "id": "b5019f1b7442",
+      "title": "6 J.Crew Outfit Formulas That Are Guaranteed to Get You Comp",
+      "gold": [
+        "j.crew"
+      ],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [
+        "j.crew"
+      ],
+      "precision": null,
+      "recall": 0.0
+    },
+    {
+      "id": "b5d211a5662a",
+      "title": "Sky Blue Is the Only Eyeshadow Color You Need in 2026",
+      "gold": [
+        "anna sui",
+        "fara homidi beauty",
+        "marc jacobs",
+        "pat mcgrath"
+      ],
+      "predicted": [
+        "chanel",
+        "cos",
+        "zara"
+      ],
+      "tp": [],
+      "fp": [
+        "chanel",
+        "cos",
+        "zara"
+      ],
+      "fn": [
+        "anna sui",
+        "fara homidi beauty",
+        "marc jacobs",
+        "pat mcgrath"
+      ],
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "id": "b5fd71a14492",
+      "title": "The Pussycat Dolls Are Back! The Now-Trio Stepped Out in NYC",
+      "gold": [
+        "miu miu",
+        "off-white"
+      ],
+      "predicted": [
+        "off-white"
+      ],
+      "tp": [
+        "off-white"
+      ],
+      "fp": [],
+      "fn": [
+        "miu miu"
+      ],
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    {
+      "id": "c7736c227556",
+      "title": "90s Spring Outfits: Gwyneth Paltrow",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "d22373cb1c93",
+      "title": "The Best Street Style Photos From the Fall 2026 Shows in Tok",
+      "gold": [],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "precision": null,
+      "recall": null
+    },
+    {
+      "id": "d52f19b6d2f6",
+      "title": "Bella Hadid Just Launched a Limited-Edition, Spring-Inspired",
+      "gold": [
+        "orebella"
+      ],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [
+        "orebella"
+      ],
+      "precision": null,
+      "recall": 0.0
+    },
+    {
+      "id": "d7dfbfaf06a2",
+      "title": "Everything to Know About Loli Bahia, Rosalía’s Rumored New G",
+      "gold": [
+        "louis vuitton",
+        "saint laurent"
+      ],
+      "predicted": [
+        "chanel",
+        "givenchy",
+        "gucci",
+        "prada",
+        "saint laurent",
+        "versace"
+      ],
+      "tp": [
+        "saint laurent"
+      ],
+      "fp": [
+        "chanel",
+        "givenchy",
+        "gucci",
+        "prada",
+        "versace"
+      ],
+      "fn": [
+        "louis vuitton"
+      ],
+      "precision": 0.16666666666666666,
+      "recall": 0.5
+    },
+    {
+      "id": "e6e2cc99aef2",
+      "title": "These Spring 2026 Bag Trends Will Give You the Shoppies",
+      "gold": [
+        "bottega veneta",
+        "chanel",
+        "fendi",
+        "ferragamo",
+        "kallmeyer",
+        "valentino"
+      ],
+      "predicted": [
+        "arket",
+        "bottega veneta",
+        "chanel",
+        "dior",
+        "fendi",
+        "loewe",
+        "nordstrom",
+        "valentino"
+      ],
+      "tp": [
+        "bottega veneta",
+        "chanel",
+        "fendi",
+        "valentino"
+      ],
+      "fp": [
+        "arket",
+        "dior",
+        "loewe",
+        "nordstrom"
+      ],
+      "fn": [
+        "ferragamo",
+        "kallmeyer"
+      ],
+      "precision": 0.5,
+      "recall": 0.6666666666666666
+    },
+    {
+      "id": "f77f6e60fa9a",
+      "title": "EXCLUSIVE: Veronique Gabai Launches Rose Première by Kelly R",
+      "gold": [
+        "veronique gabai"
+      ],
+      "predicted": [],
+      "tp": [],
+      "fp": [],
+      "fn": [
+        "veronique gabai"
+      ],
+      "precision": null,
+      "recall": 0.0
+    }
+  ]
+}

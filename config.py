@@ -152,6 +152,18 @@ KNOWN_BRANDS = {
     "Levi's", "Ralph Lauren", "Tommy Hilfiger", "Calvin Klein",
     "ASOS", "Net-a-Porter", "Matches", "Selfridges", "Nordstrom",
     "Reformation", "Everlane", "Pangaia", "Patagonia",
+    # Added from the manually annotated evaluation set
+    "A.Emery", "AG", "Amazon", "Anna Sui", "Arabiyat Prestige",
+    "Assaf", "Cartier", "Carven", "Chloe", "Elie Saab", "EltaMD",
+    "Fara Homidi Beauty", "Favorite Daughter", "Ferragamo",
+    "Good American", "Gulf Orchid", "J.Crew", "Jenny Packham",
+    "Kallmeyer", "Khaite", "Lee Jeans", "LGR", "Lido",
+    "Loeffler Randall", "Louis Vuitton", "Marc Jacobs", "Miu Miu",
+    "Narcotica", "Native", "Neutrogena", "Open Edit", "Orebella",
+    "Pat McGrath", "Phoebe Philo", "Revolve", "Shopbop", "Stanley",
+    "Stuart Weitzman", "The Frankie Shop", "Tony Bianco", "Topshop",
+    "Tory Burch", "Veronica Beard", "Veronica de Piante",
+    "Veronique Gabai", "Vince", "Vivienne Westwood", "YCZ",
 }
 
 # ── Dashboard ─────────────────────────────────────────

@@ -17,8 +17,9 @@ sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
 from config import (
     DATA_RAW, DATA_PROCESSED, SPACY_MODEL,
     FASHION_STOPWORDS, MIN_KEYWORD_LENGTH,
-    MIN_KEYWORD_FREQ, MAX_KEYWORDS, KNOWN_BRANDS
+    MIN_KEYWORD_FREQ, MAX_KEYWORDS
 )
+from pipeline.brand_matcher import extract_brand_mentions
 
 # ── Load models once at module level ──────────────────────────────
 print("Loading spaCy model...", end=" ", flush=True)
@@ -135,16 +136,6 @@ def assign_time_period(date_str: str, median_date: str) -> str:
         return "B" if article_date >= median else "A"
     except Exception:
         return "A"
-
-
-def extract_brand_mentions(text: str) -> list[str]:
-    """Quick brand scan — check for known brands in text."""
-    text_lower = text.lower()
-    found = []
-    for brand in KNOWN_BRANDS:
-        if brand.lower() in text_lower:
-            found.append(brand)
-    return found
 
 
 def get_median_date(articles: list[dict]) -> str:
